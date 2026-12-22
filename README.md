@@ -57,7 +57,27 @@ For a production frontend bundle, run `npm run build`. `npm start` starts the AP
 
 Run `npm test` for the included API/client workflow checks. Run `npm run build` to verify the production client bundle. Manually verify the main workflow by adding a record, searching/filtering it, changing its status, editing it, and deleting it with MongoDB connected.
 
-The app has no authentication, so use a private database for personal data. Pagination is currently a visual placeholder; all matching records are returned. The sample data is deliberately read-only and is not persisted. No screenshot or hosted demo is included yet; capture one after running the app with MongoDB configured.
+The app has no authentication, so use a private database for personal data. Pagination is currently a visual placeholder; all matching records are returned. The sample data is deliberately read-only and is not persisted.
+
+## Screenshots and demonstration
+
+Screenshots are included in the [`screenshots/`](screenshots/) folder and are also available in this [Google Drive folder](https://drive.google.com/drive/folders/1yEX8WhPCqA0kqcrWYfNTk1NoPolSMMdv?usp=drive_link).
+
+![Trailmark screenshot 1](screenshots/Screenshot%202026-12-22%20091549.png)
+
+![Trailmark screenshot 2](screenshots/Screenshot%202026-12-22%20091611.png)
+
+![Trailmark screenshot 3](screenshots/Screenshot%202026-12-22%20091638.png)
+
+![Trailmark screenshot 4](screenshots/Screenshot%202026-12-22%20091738.png)
+
+![Trailmark screenshot 5](screenshots/Screenshot%202026-12-22%20091849.png)
+
+![Trailmark screenshot 6](screenshots/Screenshot%202026-12-22%20091946.png)
+
+![Trailmark screenshot 7](screenshots/Screenshot%202026-12-22%20092012.png)
+
+![Trailmark screenshot 8](screenshots/Screenshot%202026-12-22%20092037.png)
 
 ## AI development experience: Code0
 
@@ -72,4 +92,4 @@ Code0’s suggestions are review notes, not claims of implemented fixes. In part
 
 ## GitHub submission
 
-Create a public repository in your GitHub account, then add it as a remote and push this project. Include a screenshot or demo link after you run the application. Repository and demo links: **add your links here**.
+Create a public repository in your GitHub account, then add it as a remote and push this project. Repository link: **add your public GitHub repository URL here**. Screenshots: [Google Drive folder](https://drive.google.com/drive/folders/1yEX8WhPCqA0kqcrWYfNTk1NoPolSMMdv?usp=drive_link). Add a hosted demo URL here if you deploy the app.
