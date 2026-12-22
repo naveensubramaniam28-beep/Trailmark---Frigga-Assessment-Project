@@ -61,14 +61,14 @@ The app has no authentication, so use a private database for personal data. Pagi
 
 ## AI development experience: Code0
 
-The assessment requires using the Code0 VS Code extension. Record your own actual Code0 interactions below before submission; these entries are placeholders and must not be represented as completed work until you have performed and verified the tasks in Code0.
+Code0 was used for code understanding and review. The activities below were analysis only; Code0 did not edit project files.
 
-1. **Architecture and API review (complete in Code0):** Ask Code0 to explain the route/model relationship. Independently verify its description against `server/routes/applications.js` and `server/models/Application.js`. Record the prompt, any correction, and the final outcome.
-2. **React component assistance (complete in Code0):** Use Code0 to review or improve the application form workflow. Independently inspect required fields, error rendering, and create/edit requests. Record what changed and how it was checked.
-3. **Validation and edge case review (complete in Code0):** Ask Code0 to identify API input edge cases. Independently verify invalid status, missing fields, length limits, and malformed IDs in the route implementation. Record the result.
-4. **Debugging/testing assistance (complete in Code0):** Use Code0 to help inspect a failing test or a manually observed bug after running the project. Independently reproduce and verify the fix. Record the actual outcome.
+1. **Architecture and data flow:** Asked Code0 to explain how the React client, Express routes, Mongoose schema, and MongoDB fit together. It identified the CRUD endpoints, stored fields, validation layers, and client request flow. I checked those descriptions against `src/App.jsx`, `server/routes/applications.js`, `server/models/Application.js`, and `server/index.js`. One detail needed correction: an array POST body does not bypass the required field checks; `validateInput` sees missing `company` and `role` and reports them. The route also does not explicitly reject non-object request bodies.
+2. **Form workflow and accessibility:** Asked Code0 to trace add/edit submission, including client checks, POST/PATCH requests, error handling, and refresh after success. It suggested announcing dynamic errors with an ARIA live region and ensuring explicit labels. I checked the form and submit handler in `src/App.jsx`; this was a review suggestion only and was not implemented in this session.
+3. **Validation edge cases:** Asked Code0 to review missing fields, status values, field lengths, dates, IDs, and unexpected bodies. Its useful confirmed concern is that `Date.parse` can normalize impossible calendar dates rather than reject them. I checked the route’s use of `Date.parse` and the separate ID checks. Treat proposed edge cases as review findings until reproduced with HTTP requests; no production changes were made from this review.
+4. **Test and debugging review:** Asked Code0 to run the existing test suite when no specific failure was available, then explain what the tests cover and miss. Code0 reported 2 passing tests. I independently ran `npm test` and `npm run build`; both passed. The current tests inspect source text and do not exercise live HTTP responses, database operations, or browser interactions.
 
-Do not claim Code0 generated, edited, or tested code unless you used the extension for that activity. Replace this section with concise, truthful notes from your session.
+Code0’s suggestions are review notes, not claims of implemented fixes. In particular, its later claim that array request bodies pass the required checks conflicts with the actual `validateInput` logic and was not adopted.
 
 ## GitHub submission
 
